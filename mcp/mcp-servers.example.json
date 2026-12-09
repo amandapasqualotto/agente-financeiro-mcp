@@ -1,0 +1,17 @@
+{
+  "_comentario": "Formato mcpServers (Claude Desktop, Cursor e similares). Valores reais só no arquivo local da sua IA, nunca no repositório.",
+  "mcpServers": {
+    "pluggy": {
+      "type": "http",
+      "url": "https://mcp.pluggy.ai/mcp"
+    },
+    "plaid": {
+      "command": "/CAMINHO/ABSOLUTO/PARA/uvx",
+      "args": ["mcp-server-plaid"],
+      "env": {
+        "PLAID_CLIENT_ID": "COLE_AQUI_SO_NO_ARQUIVO_LOCAL",
+        "PLAID_SECRET": "COLE_AQUI_SO_NO_ARQUIVO_LOCAL"
+      }
+    }
+  }
+}

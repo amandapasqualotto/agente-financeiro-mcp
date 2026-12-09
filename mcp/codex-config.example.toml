@@ -1,0 +1,19 @@
+# Trecho de exemplo para ~/.codex/config.toml
+# NÃO coloque valores reais aqui: este arquivo vai para o GitHub.
+# Antes de editar o config real:  cp ~/.codex/config.toml ~/.codex/config.toml.bak && chmod 600 ~/.codex/config.toml
+# Se você já criou os servidores pelo formulário do Codex, NÃO duplique as seções.
+
+# 1) Pluggy — Streamable HTTP, só documentação, sem chave
+[mcp_servers.pluggy]
+url = "https://mcp.pluggy.ai/mcp"
+
+# 2) Plaid — STDIO, Sandbox
+#    command = caminho absoluto do uvx (descubra com: command -v uvx  |  no Windows: where uvx)
+[mcp_servers.plaid]
+command = "/CAMINHO/ABSOLUTO/PARA/uvx"
+args = ["mcp-server-plaid"]
+startup_timeout_sec = 60
+
+[mcp_servers.plaid.env]
+PLAID_CLIENT_ID = "COLE_AQUI_SO_NO_ARQUIVO_LOCAL"
+PLAID_SECRET = "COLE_AQUI_SO_NO_ARQUIVO_LOCAL"

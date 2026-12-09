@@ -1,0 +1,15 @@
+{
+  "inputs": [
+    { "type": "promptString", "id": "plaid_client_id", "description": "Plaid Client ID" },
+    { "type": "promptString", "id": "plaid_secret", "description": "Plaid Secret (Sandbox)", "password": true }
+  ],
+  "servers": {
+    "pluggy": { "type": "http", "url": "https://mcp.pluggy.ai/mcp" },
+    "plaid": {
+      "type": "stdio",
+      "command": "C:\\Users\\SEU_USUARIO\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\uvx.exe",
+      "args": ["--python", "3.12", "--exclude-newer", "2025-10-01", "mcp-server-plaid"],
+      "env": { "PLAID_CLIENT_ID": "${input:plaid_client_id}", "PLAID_SECRET": "${input:plaid_secret}" }
+    }
+  }
+}

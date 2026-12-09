@@ -1,0 +1,21 @@
+{
+  "security": {
+    "auth": {
+      "selectedType": "gemini-api-key"
+    }
+  },
+  "mcpServers": {
+    "pluggy": {
+      "httpUrl": "https://mcp.pluggy.ai/mcp"
+    },
+    "plaid": {
+      "command": "C:\\Users\\SEU_USUARIO\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\uvx.exe",
+      "args": ["--python", "3.12", "--exclude-newer", "2025-10-01", "mcp-server-plaid"],
+      "env": {
+        "PLAID_CLIENT_ID": "$PLAID_CLIENT_ID",
+        "PLAID_SECRET": "$PLAID_SECRET"
+      },
+      "timeout": 60000
+    }
+  }
+}
