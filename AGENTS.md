@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Stage-one financial responses use the deterministic browser-safe service in `src/lib/finance.ts` and the exact JSON fixture; this keeps the educational demo offline and free of credentials.
+- Compose chat with installed AI Elements primitives; keep conversation history in React session state because this stage explicitly excludes backend persistence.
+- Keep financial arithmetic and read-only safeguards in the shared service with concrete tests; presentation must never reinterpret credit balances as cash.
